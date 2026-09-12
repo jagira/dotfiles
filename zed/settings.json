@@ -8,6 +8,7 @@
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
   "format_on_save": "on",
+  "bottom_dock_layout": "contained",
   "diff_view_style": "split",
   "colorize_brackets": true,
   "confirm_quit": true,
@@ -66,15 +67,17 @@
   },
   // Terminal
   "terminal": {
-    "dock": "left",
-    "default_width": 9999
+    "flexible": false,
+    "dock": "right",
+    "default_width": 9999.0
   },
   // UI Panels
   "project_panel": {
+    "git_status_indicator": true,
     "dock": "left"
   },
   "git_panel": {
-    "dock": "right"
+    "dock": "left"
   },
   "title_bar": {
     "show_branch_name": true,
