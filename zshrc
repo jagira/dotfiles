@@ -45,7 +45,7 @@ alias rc="rails console"
 alias rlc="rails log:clear"
 alias rn="rails notes"
 alias cop="rubocop"
-alias audit="bundle-audit check --update && brakeman"
+alias audit="bundle-audit check --update && herb analyze && brakeman"
 alias devlog='tail -f log/development.log'
 
 # git aliases
